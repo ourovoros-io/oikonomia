@@ -71,7 +71,7 @@ tauri-plugin-single-instance = "2.5.2"
 # (`tray/status_notifier.rs`). tauri-plugin-single-instance already builds
 # zbus with its default features on Linux, so this adds no crate.
 [target.'cfg(target_os = "linux")'.dependencies]
-zbus = "=5.19.0"
+zbus = "=5.19.2"
 # Checks that the appindicator library loads before the tray is created
 # (`tray::install`); without it tray-icon panics.
 appindicator-probe = { path = "../../../crates/appindicator-probe" }
